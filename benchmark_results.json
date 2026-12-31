@@ -1,0 +1,17 @@
+{
+    "BM25": {
+        "hits": 10,
+        "total": 10,
+        "hit_rate": 100.0
+    },
+    "Hybrid": {
+        "hits": 10,
+        "total": 10,
+        "hit_rate": 100.0
+    },
+    "Hybrid + Reranking": {
+        "hits": 10,
+        "total": 10,
+        "hit_rate": 100.0
+    }
+}
