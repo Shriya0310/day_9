@@ -1,0 +1,5 @@
+pymupdf
+pandas
+rank-bm25
+sentence-transformers
+torch
